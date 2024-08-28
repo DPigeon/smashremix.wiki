@@ -1,16 +1,5 @@
-**Release Process Automation**
+**Improvements**
 
-```mermaid
-sequenceDiagram
-    actor U as User
-    participant A as Private_Repo
-    participant B as Public_Repo
-    U->>A: workflow_dispatch: [Version, HEX_CRC]
-    loop git diff
-        A->>A: Find files since last release
-    end
-    A->>B: push
-    A->>B: release
-```
+- [Release Process](/Release-Process)
 
 
