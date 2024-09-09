@@ -7,7 +7,7 @@ sequenceDiagram
     participant B as Public_Repo
     U->>A: workflow_dispatch: [Version, HEX_CRC]
     loop git log
-        A->>A: Find files since last release
+        A->>A: Find updated files since last release
     end
     A->>B: push
     A->>B: release
